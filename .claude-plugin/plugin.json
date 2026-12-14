@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Mustafa Morkas"
+  },
+  "description": "Drafts a brand playbook for a business so its reels all look the same, in plain words, then plans one reel at a time with script, caption, and edit brief drafts for owner review. It does not record, edit, or post reels.",
+  "displayName": "Reel Brand Playbook",
+  "documentationUrl": "https://github.com/mmsample97/reel-brand-playbook",
+  "homepage": "https://github.com/mmsample97/reel-brand-playbook",
+  "keywords": [
+    "reels",
+    "brand-playbook",
+    "small-business",
+    "social-media",
+    "script",
+    "caption",
+    "content-planning"
+  ],
+  "license": "MIT",
+  "name": "m97-reel-brand-playbook",
+  "repository": "https://github.com/mmsample97/reel-brand-playbook",
+  "version": "1.0.0",
+  "privacyPolicyUrl": "https://github.com/mmsample97/reel-brand-playbook#data-handling",
+  "supportUrl": "https://github.com/mmsample97/reel-brand-playbook/issues",
+  "termsOfServiceUrl": "https://github.com/mmsample97/reel-brand-playbook/blob/main/LICENSE"
+}
